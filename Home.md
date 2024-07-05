@@ -105,10 +105,4 @@ The Fruit Recognition System is a Java-based application designed to classify fr
 4. Push to the branch (`git push origin feature-branch`).
 5. Open a pull request.
 
-## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgements
-
-- Inspiration for this project came from various machine learning and neural network resources.
